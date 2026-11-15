@@ -11,7 +11,7 @@ Systems engineering student (8th semester, U. Libre) and fullstack developer who
 </div>
 
 ### Recently 
-- 🤖 Shipped a two-layer PR review agent (deterministic rules + Gemini AI) on [`AppLifeCicle`](https://github.com/ThomasJuti/AppLifeCicle), a hexagonal-architecture banking console on AWS
+- 🤖 Shipped a two-layer PR review agent (deterministic rules + AI agents) on [`AppLifeCicle`](https://github.com/ThomasJuti/AppLifeCicle), a hexagonal-architecture banking console on AWS
 - 🏦 building internal banking apps in production at Banco de Bogotá
   
 ### Highlights
