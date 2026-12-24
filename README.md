@@ -41,3 +41,6 @@ autonomous agents. Shipped the agent-reliability metrics.
 📫 [thomasjuti1210@gmail.com](mailto:thomasjuti1210@gmail.com) · [LinkedIn](https://www.linkedin.com/in/thomasjutinico)
 
 </div>
+
+
+Feliz Navidad 🎅🏾
